@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --peach: #FFCCB5;
+  --cream: #FFF4EC;
+  --sand: #F4D9C3;
+  --coral: #FF8F70;
+  --chocolate: #5A4231;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #FFF4EC 0%, #F4D9C3 100%);
+  min-height: 100vh;
+}
+
+@layer utilities {
+  .gradient-peach {
+    background: linear-gradient(135deg, #FFCCB5 0%, #FFF4EC 100%);
+  }
+  
+  .gradient-coral {
+    background: linear-gradient(135deg, #FF8F70 0%, #FFCCB5 100%);
+  }
+  
+  .shadow-soft {
+    box-shadow: 0 10px 40px rgba(90, 66, 49, 0.1);
+  }
+  
+  .shadow-gentle {
+    box-shadow: 0 5px 20px rgba(90, 66, 49, 0.08);
+  }
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF4EC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FFCCB5;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF8F70;
+}
+
+/* 3D Flip Card Styles */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
